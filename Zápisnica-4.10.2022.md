@@ -1,5 +1,4 @@
-# Zápisnica
-# 4.10.2022
+# Zápisnica 4.10.2022
 ### Zoznam prítomných:<br/>
 * Kostrian Lukáš
 * 	Peter Verčimák
