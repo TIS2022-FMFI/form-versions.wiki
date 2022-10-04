@@ -1,0 +1,1 @@
+* pri prvom spustení appky bude potrebné zadať meno a ID zamestnanca, ktoré bude viditeľné v logu pri edite
