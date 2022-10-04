@@ -17,7 +17,7 @@ Ak budeme implementovať aplikáciu v jazyku python, tak môžeme pracovat s tou
 Jazyk implementácie zatiaľ nie je vybraný.<br/>
 Spísanie otázok na doplnenie pre zadávateľa.<br/>
 Návrhy týkajúce sa budúcej činnosti si spíšeme do nového dokumentu.<br/>
-####Nove návrhy:<br/>
+#### Nove návrhy:<br/>
 * Nejaký typ prihlásenia napr.: pri spusteni zadat meno+id<br/>
 
 Napíšeme mail zadávateľovi, aby nám poslal potrebné súbory.<br/>
