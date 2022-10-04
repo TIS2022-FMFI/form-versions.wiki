@@ -5,7 +5,7 @@ Zoznam prítomných:<br/>
 * 	Peter Verčimák
 * 	Krištof Jakub
 * 	Barbora Vicianová<br/>
-Plánovaná agenda:<br/>
+### Plánovaná agenda:<br/>
 1. Spísanie poznámok zo stretnutia so zadávatelom, ktoré sa uskutočnilo 29.9.2022<br/>
 2. Spísanie vyskytnutých otázok pre zadávateľa<br/>
 
