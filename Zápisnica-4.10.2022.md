@@ -18,7 +18,7 @@ Jazyk implementácie zatiaľ nie je vybraný.<br/>
 Spísanie otázok na doplnenie pre zadávateľa.<br/>
 Návrhy týkajúce sa budúcej činnosti si spíšeme do nového dokumentu.<br/>
 Nove návrhy:<br/>
-Nejaký typ prihlásenia napr.: pri spusteni zadat meno+id<br/>
+* Nejaký typ prihlásenia napr.: pri spusteni zadat meno+id<br/>
 Napíšeme mail zadávateľovi, aby nám poslal potrebné súbory.<br/>
 Naplánovanie dalšieho meetingu: utorok od 13.00 do 15.00<br/><br/>
 
