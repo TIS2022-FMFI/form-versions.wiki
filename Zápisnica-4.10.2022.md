@@ -4,10 +4,10 @@ Zoznam prítomných:<br/>
 * Kostrian Lukáš
 * 	Peter Verčimák
 * 	Krištof Jakub
-* 	Barbora Vicianová
+* 	Barbora Vicianová<br/>
 Plánovaná agenda:<br/>
-Spísanie poznámok zo stretnutia so zadávatelom, ktoré sa uskutočnilo 29.9.2022<br/>
-Spísanie vyskytnutých otázok pre zadávateľa<br/>
+1. Spísanie poznámok zo stretnutia so zadávatelom, ktoré sa uskutočnilo 29.9.2022<br/>
+2. Spísanie vyskytnutých otázok pre zadávateľa<br/>
 
 Vytvorenie zdieľaného dokumentu s názvom ZHRNUTIE MEETINGU z poznámok, ktoré boli napísané na prvom stretnutí zo zadávateľom. <br/>
 Navrhujeme desktop aplikáciu namiesto web aplikácie.<br/>
