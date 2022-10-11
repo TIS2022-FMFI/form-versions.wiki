@@ -1,10 +1,10 @@
 # Zápisnica 11.10.2022
-## Zoznam prítomných:<br>
+### Zoznam prítomných:<br>
 * 	Kostrian Lukáš
 * 	Peter Verčimák
 * 	Krištof Jakub
 * 	Barbora Vicianová
-## Plánovaná agenda:<br>
+### Plánovaná agenda:<br>
 * Vytvorenie katalógu požiadaviek<br>
 
 Upresnenie funkcionalít systému.<br>
