@@ -15,8 +15,8 @@
 * Dodatočné otázky zadávateľom.<br>
 
 ### Plán na budúci týždeň
-	Kostrian Lukáš: DVP tabuka<br>
-	Krištof Jakub: komunikácia so zadávateľmi<br>
+	Kostrian Lukáš: DVP tabuka
+	Krištof Jakub: komunikácia so zadávateľmi
 
 V Bratislave, dňa 18.10.2022
 
