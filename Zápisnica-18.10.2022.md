@@ -7,15 +7,16 @@
 ### Plánovaná agenda:
 * 	Analýza tabuliek.
 * 	Dalšie úpravy v Katalógu požiadaviek.<br>
-Analýza DVP tabulky.<br>
-Analýza DOD tabulky.<br>
-Doplnenenie slovník pojmov.<br>
-Doplnenenie Špecifikácie požiadaviek.<br>
-Dotatočné otázky zadávateľom.<br>
+### Priebeh:
+* Analýza DVP tabulky.<br>
+* Analýza DOD tabulky.<br>
+* Doplnenie slovník pojmov.<br>
+* Doplnenie Špecifikácie požiadaviek.<br>
+* Dodatočné otázky zadávateľom.<br>
 
 ### Plán na budúci týždeň
 	Kostrian Lukáš: DVP tabuka<br>
-	Krištof Jakub: komunikácia zo zadávateľmi<br>
+	Krištof Jakub: komunikácia so zadávateľmi<br>
 
 V Bratislave, dňa 18.10.2022
 
