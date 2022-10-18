@@ -5,17 +5,17 @@
 	Krištof Jakub
 	Barbora Vicianová
 ### Plánovaná agenda:
-	Analýza tabuliek.
-	Dalšie úpravy v Katalógu požiadaviek.
-Analýza DVP tabulky.
-Analýza DOD tabulky.
-Doplnenenie slovník pojmov.
-Doplnenenie Špecifikácie požiadaviek.
-Dotatočné otázky zadávateľom.
+* 	Analýza tabuliek.
+* 	Dalšie úpravy v Katalógu požiadaviek.<br>
+Analýza DVP tabulky.<br>
+Analýza DOD tabulky.<br>
+Doplnenenie slovník pojmov.<br>
+Doplnenenie Špecifikácie požiadaviek.<br>
+Dotatočné otázky zadávateľom.<br>
 
 ### Plán na budúci týždeň
-	Kostrian Lukáš: DVP tabuka
-	Krištof Jakub: komunikácia zo zadávateľmi
+	Kostrian Lukáš: DVP tabuka<br>
+	Krištof Jakub: komunikácia zo zadávateľmi<br>
 
 V Bratislave, dňa 18.10.2022
 
