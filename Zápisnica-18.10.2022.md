@@ -15,8 +15,12 @@
 * Dodatočné otázky zadávateľom.<br>
 
 ### Plán na budúci týždeň
-	Kostrian Lukáš: DVP tabuka
-	Krištof Jakub: komunikácia so zadávateľmi
+* Kostrian Lukáš: DVP tabuka
+* Krištof Jakub: komunikácia so zadávateľmi
+* Peter Verčimák: DoD tabulka - podtabulka ZSB
+* Barbora Vicianová: DoD tabulka - podtabulka BOM
+
+
 
 V Bratislave, dňa 18.10.2022
 
