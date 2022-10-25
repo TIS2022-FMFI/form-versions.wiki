@@ -13,9 +13,9 @@ návrh prvotného používateľského rozhrania:<br>
 * Zobrazenie a ID požívateľa
 * tlačidlo na nahrávanie súborov
 * po kliknutí sa objavia možnosti:
- * * nahrávanie CATIA súboru
- * * nahrávanie obrázku  
- * * tlačidlo na nahranie do databázy
+ * nahrávanie CATIA súboru
+ * nahrávanie obrázku  
+ * tlačidlo na nahranie do databázy
 * tlačidlo na vyhladávanie v databáze
 
 ### Otázky
